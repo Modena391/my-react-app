@@ -1,0 +1,76 @@
+:root {
+  --text: #c8cbd2;
+  --text-h: #f7f7fb;
+  --muted: #8f97a8;
+  --bg: #0b1020;
+  --panel: rgba(18, 27, 48, 0.82);
+  --border: rgba(129, 148, 185, 0.2);
+  --border-strong: rgba(129, 148, 185, 0.4);
+  --accent: #35c6ff;
+  --accent-strong: #1679f6;
+  --chip: rgba(28, 40, 67, 0.92);
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+
+  --sans: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --heading: 'Fraunces', 'Georgia', serif;
+
+  font: 18px/155% var(--sans);
+  letter-spacing: 0.01em;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(53, 198, 255, 0.2), transparent 28%),
+    radial-gradient(circle at 90% 0%, rgba(22, 121, 246, 0.24), transparent 22%),
+    linear-gradient(180deg, #0d1328 0%, #0b1020 40%, #070b16 100%);
+}
+
+#root {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  min-height: 100svh;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  letter-spacing: -0.04em;
+  line-height: 0.96;
+  margin: 10px 0 16px;
+  @media (max-width: 1024px) {
+    margin-top: 8px;
+  }
+}
+
+h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0;
+}
